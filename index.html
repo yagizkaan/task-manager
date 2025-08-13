@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Practice</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Görev Yöneticisi</h1>
+
+      <form id="taskForm" class="task-form">
+        <div class="form-group">
+          <label for="taskDescription">Görev Açıklaması:</label>
+          <input
+            type="text"
+            id="taskDescription"
+            name="taskDescription"
+            placeholder="Görev Açıklaması Giriniz"
+            required
+          />
+        </div>
+        <div class="form-group">
+          <label for="taskDueDate">Son Tarih:</label>
+          <input type="date" id="taskDueDate" name="taskDueDate" required />
+        </div>
+        <button type="submit" class="btn btn-primary">Görev Ekle</button>
+      </form>
+
+      <div class="filter-section">
+        <label> Görevleri Filtere:</label>
+        <div class="filter-options">
+          <input
+            type="radio"
+            id="filterAll"
+            name="filter"
+            value="all"
+            checked
+          />
+          <label for="filterAll">Tümü</label>
+
+          <input type="radio" id="filterActive" name="filter" value="active" />
+          <label for="filterActive">Aktif</label>
+
+          <input
+            type="radio"
+            id="filterCompleted"
+            name="filter"
+            value="completed"
+          />
+          <label for="filterCompleted">Tamamlanan</label>
+        </div>
+      </div>
+
+      <div class="task-list" id="taskList"></div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
